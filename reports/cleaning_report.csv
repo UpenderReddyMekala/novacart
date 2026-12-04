@@ -1,0 +1,14 @@
+issue,affected_rows,decision
+Duplicate orders,204,Keep one identical copy
+Duplicate feedback,112,Keep one identical copy
+Order status formatting,409,Trim and lowercase
+Region formatting,409,Trim and standardize capitalization
+Order amount formatting,272,Remove leading dollar symbol
+order_date slash format,817,Parse month/day/year; export standardized UTC
+signup_date slash format,0,Parse month/day/year; export standardized UTC
+feedback_date slash format,279,Parse month/day/year; export standardized UTC
+Ratings supplied on tickets,56,Clear rating; preserve original and flag
+Feedback edge whitespace,223,Trim edges; preserve original text
+customer_absent_from_orders,25,Keep row and flag for review
+undocumented_channel,466,Keep row and flag for review
+ticket_response_missing,2,Keep row and flag for review

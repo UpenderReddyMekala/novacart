@@ -1,0 +1,12 @@
+issue,affected_rows,action
+orders: identical duplicates,304,Keep one identical copy
+feedback: identical duplicates,171,Keep one identical copy
+order_total_usd renamed,20291,Use order_amount to maintain the existing output schema
+order_status: formatting,609,Standardize spaces and capitalization
+customer_region: formatting,609,Standardize spaces and capitalization
+order_amount: formatting,406,Remove leading dollar symbol and convert to number
+Ratings on tickets,86,Clear rating; preserve original and flag
+Feedback edge whitespace,342,Trim edges; preserve original text
+customer_absent_from_orders,49,Retain and flag for review
+undocumented_channel,710,Retain and flag for review
+ticket_response_missing,5,Retain and flag for review

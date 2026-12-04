@@ -1,0 +1,12 @@
+dataset,metric,count
+orders,Previous rows,13618
+orders,Current rows,20291
+orders,New IDs,6673
+orders,Previous IDs absent,0
+orders,Unknown outcomes now known,4252
+orders,Known outcomes now unknown,0
+orders,Known outcomes changed,0
+feedback,Previous rows,5578
+feedback,Current rows,8555
+feedback,New IDs,2977
+feedback,Previous IDs absent,0

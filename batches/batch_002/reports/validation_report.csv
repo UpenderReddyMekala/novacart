@@ -1,0 +1,45 @@
+check,passed
+orders: row count reconciles,True
+orders: IDs present,True
+orders: IDs unique,True
+orders: original IDs retained,True
+orders: customer IDs present,True
+feedback: row count reconciles,True
+feedback: IDs present,True
+feedback: IDs unique,True
+feedback: original IDs retained,True
+feedback: customer IDs present,True
+Output uses order_amount,True
+Source amount name removed,True
+Order statuses valid,True
+Regions valid,True
+Email consent valid and present,True
+is_first_order: binary or missing,True
+was_returned: binary or missing,True
+was_late: binary or missing,True
+reordered_within_90d: binary or missing,True
+was_late: unknown values preserved,True
+reordered_within_90d: unknown values preserved,True
+order_amount: numeric and present,True
+order_amount: non-negative,True
+discount_amount: numeric and present,True
+discount_amount: non-negative,True
+items: numeric and present,True
+items: non-negative,True
+Items: positive whole numbers,True
+Order dates readable,True
+Signup dates readable,True
+Feedback dates readable,True
+Orders on or after signup,True
+Customer signup dates consistent,True
+Customer regions consistent,True
+Feedback types valid,True
+Review ratings: whole numbers from 1 to 5,True
+Tickets have no ratings,True
+Reviews have no response time,True
+Present response times numeric and non-negative,True
+Feedback text non-empty,True
+Feedback edges trimmed,True
+Supplied feedback order IDs exist,True
+Linked customers match,True
+Linked feedback on or after order,True

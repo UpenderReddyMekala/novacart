@@ -1,0 +1,4 @@
+check,count
+Orders sharing customer and timestamp,0
+Outcome 0 with observed reorder within 90 days,0
+Outcome 1 without observed reorder within 90 days,0

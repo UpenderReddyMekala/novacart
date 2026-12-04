@@ -1,0 +1,41 @@
+file,check,count
+orders.csv,Delivered rows,20595
+orders.csv,Extra identical rows,304
+orders.csv,Rows after identical deduplication,20291
+orders.csv,Missing record IDs,0
+orders.csv,Rows with conflicting IDs,0
+orders.csv,Missing or blank: order_id,0
+orders.csv,Missing or blank: customer_id,0
+orders.csv,Missing or blank: order_date,0
+orders.csv,Missing or blank: order_status,0
+orders.csv,Missing or blank: order_total_usd,0
+orders.csv,Missing or blank: discount_amount,0
+orders.csv,Missing or blank: items,0
+orders.csv,Missing or blank: main_category,0
+orders.csv,Missing or blank: customer_region,0
+orders.csv,Missing or blank: signup_date,0
+orders.csv,Missing or blank: is_first_order,0
+orders.csv,Missing or blank: main_product,0
+orders.csv,Missing or blank: was_returned,0
+orders.csv,Missing or blank: was_late,1164
+orders.csv,Missing or blank: reordered_within_90d,6974
+orders.csv,Missing or blank: email_opt_in,0
+orders.csv,Amounts with dollar prefix,406
+orders.csv,Amounts unreadable after normalization,0
+feedback.csv,Delivered rows,8726
+feedback.csv,Extra identical rows,171
+feedback.csv,Rows after identical deduplication,8555
+feedback.csv,Missing record IDs,0
+feedback.csv,Rows with conflicting IDs,0
+feedback.csv,Missing or blank: feedback_id,0
+feedback.csv,Missing or blank: customer_id,0
+feedback.csv,Missing or blank: order_id,645
+feedback.csv,Missing or blank: feedback_date,0
+feedback.csv,Missing or blank: type,0
+feedback.csv,Missing or blank: contact_channel,0
+feedback.csv,Missing or blank: first_response_minutes,4747
+feedback.csv,Missing or blank: rating,3727
+feedback.csv,Missing or blank: text,0
+feedback.csv,Tickets with ratings,86
+feedback.csv,Tickets missing response time,5
+feedback.csv,Feedback with edge whitespace,342
